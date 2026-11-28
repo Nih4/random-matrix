@@ -2,7 +2,7 @@
 
 Simulation of Wigner's semicircle distribution using random matrices and Catalan numbers.
 
-This is the code for my article **"When Physicists Gave Up and Rolled the Dice: Proof of the Semicircle Law by Counting Walks"** (Nov 21, 2026): <https://substack.com/home/post/p-225849426>
+This is the code for my article **"When Physicists Gave Up and Rolled the Dice: Proof of the Semicircle Law by Counting Walks"** (Nov 21, 2026): <(https://nikdoesmath.substack.com/p/when-physicists-gave-up-and-rolled)>
 
 ## Background
 

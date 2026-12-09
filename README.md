@@ -68,7 +68,7 @@ python wigner_semicircle.py
 
 ### Output
 
-![Wigner semicircle output](wigner_semicircle.png)
+![Wigner semicircle output](semicircle_growth.png)
 
 ## Part 2: Marchenko-Pastur law on real stock data
 
@@ -114,9 +114,9 @@ Real stock returns are not iid: the stocks share a common market factor. Eigenva
 | 5 years | 100 | 1236 | 0.081 | 12 | 28.4 | 5.3 | 0.723 | 1.19 |
 | 10 years | 100 | 2470 | 0.040 | 13 | 28.2 | 4.5 | 0.725 | 1.04 |
 
-![3-year spectrum](marchenko-pastur/figures/market_mp_3_year.png)
-![5-year spectrum](marchenko-pastur/figures/market_mp_5_year.png)
-![10-year spectrum](marchenko-pastur/figures/market_mp_10_year.png)
+![3-year spectrum](market_mp_3_year.png)
+![5-year spectrum](market_mp_5_year.png)
+![10-year spectrum](market_mp_10_year.png)
 
 ![MP simulation](marchenko-pastur/figures/mp_simulation.png)
 

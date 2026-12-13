@@ -118,7 +118,7 @@ Real stock returns are not iid: the stocks share a common market factor. Eigenva
 ![5-year spectrum](market_mp_5_year.png)
 ![10-year spectrum](market_mp_10_year.png)
 
-![MP simulation](marchenko-pastur/figures/mp_simulation.png)
+![MP simulation](mp_simulation.png)
 
 **Shuffled control.** The control stays essentially inside the σ² = 1 MP band: only 0.2% of shuffled eigenvalues fall outside it, and the largest is just above the edge (1.90 vs 1.87, 1.70 vs 1.65, 1.48 vs 1.44), as expected at finite N. The pipeline behaves correctly on noise.
 
